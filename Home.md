@@ -1,5 +1,4 @@
-
-## Welcome to the official wiki for BANGOUT ™, the social media for fighters to search for potential matches.
+Welcome to the official wiki for BANGOUT ™, the social media for fighters to search for potential matches.
 
 
 ## User Stories:
