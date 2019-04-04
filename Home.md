@@ -18,3 +18,5 @@ Welcome to the official wiki for BANGOUT ™, the social media for fighters to s
 6. As a functioning member of society, I want to know where my fight is before I accept so I don't waste the hours in my busy day travelling to my fight.
 
 7. As a female fighter, I want the ability to choose which gender I am/want to fight so that I don't have to fight with men.
+
+8. As a Google fanboy, I want to be able to sign in using my google account so I don't have to remember another password.
