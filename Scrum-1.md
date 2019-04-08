@@ -6,3 +6,6 @@ For our first scrum, we decided to begin working on the user story of giving use
 Hayden - Wiki
 
 Andrew - Code
+
+## Product Backlog
+We had an initial issue within our code where we were unable to resize and transform the text box. It has now since been fixed and we have a properly sized and positioned text box.
